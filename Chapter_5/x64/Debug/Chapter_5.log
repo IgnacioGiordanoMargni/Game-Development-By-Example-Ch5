@@ -1,0 +1,24 @@
+﻿  Chapter_5.cpp
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,38): warning C4244: 'argument': conversion from 'T' to 'unsigned int', possible loss of data
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,38): warning C4244:         with
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,38): warning C4244:         [
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,38): warning C4244:             T=float
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,38): warning C4244:         ]
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,26): warning C4244: 'argument': conversion from 'T' to 'unsigned int', possible loss of data
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,26): warning C4244:         with
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,26): warning C4244:         [
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,26): warning C4244:             T=float
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Chapter_5.cpp(20,26): warning C4244:         ]
+  Hero.cpp
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,70): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,70): warning C4244:         with
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,70): warning C4244:         [
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,70): warning C4244:             T=unsigned int
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,70): warning C4244:         ]
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,43): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,43): warning C4244:         with
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,43): warning C4244:         [
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,43): warning C4244:             T=unsigned int
+C:\Users\icasa\source\repos\Chapter_5\Chapter_5\Hero.cpp(27,43): warning C4244:         ]
+  Generating Code...
+  Chapter_5.vcxproj -> C:\Users\icasa\source\repos\Chapter_5\x64\Debug\Chapter_5.exe
